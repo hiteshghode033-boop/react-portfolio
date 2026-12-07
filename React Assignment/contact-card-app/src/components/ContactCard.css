@@ -1,0 +1,28 @@
+
+.contact-card {
+  width: 280px;
+  padding: 25px;
+  margin: 15px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-left: 5px solid #1565c0;
+  transition: 0.3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card h2 {
+  color: #1565c0;
+  margin-bottom: 20px;
+}
+
+.contact-card p {
+  color: #444;
+  margin: 12px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}

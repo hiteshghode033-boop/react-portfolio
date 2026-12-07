@@ -1,0 +1,10 @@
+npm create vite@latest my-react-app-01 
+terminate the project --> ctrl + cd
+you have to inside the project by using below command 
+cd project-name 
+npm run dev
+npm install bootstrap
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
+npm install react-router-dom
+npm run dev -- --porr 6786

@@ -1,0 +1,40 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container div {
+  background-color: white;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.container h1 {
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+.container p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.container h3 {
+  color: #555;
+}

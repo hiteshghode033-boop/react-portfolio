@@ -1,0 +1,29 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eaf2f8;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.app-container h1 {
+  color: #1565c0;
+  margin-bottom: 35px;
+}
+
+.contact-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}

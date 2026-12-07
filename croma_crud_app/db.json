@@ -1,0 +1,14 @@
+{
+    "mobiles":[
+        {
+            "brand": "Apple",
+            "model": "iPhone 13",
+            "price": 999,
+            "storage": "128GB",
+            "color": "Blue",
+            "instock": true,
+            "imageURL": "demo.jpg",
+            "id": 111
+        }
+    ]
+}

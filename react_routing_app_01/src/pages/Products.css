@@ -1,0 +1,15 @@
+.product-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  height: 100%;
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.product-card:hover {
+  box-shadow: 0 3px 10px gray;
+}

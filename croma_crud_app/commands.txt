@@ -1,0 +1,11 @@
+npm create vite@latest my-react-app-01 
+terminate the project --> ctrl + cd
+you have to inside the project by using below command 
+cd project-name 
+npm run dev
+npm install bootstrap
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
+npm install react-router-domnpx json-server --watch db.json --port 4001
+croma_crud_app>
+npm install json-server

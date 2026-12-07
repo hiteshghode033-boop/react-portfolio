@@ -1,0 +1,46 @@
+.blog-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.blog-title {
+    color: darkblue;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.blog-author {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.blog-image {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.blog-description {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+@media (max-width: 576px) {
+    .blog-container {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .blog-image {
+        height: 220px;
+    }
+}
